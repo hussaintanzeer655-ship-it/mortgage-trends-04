@@ -1,0 +1,8 @@
+/* simple region legend */
+:root{--bg:#fbfbfe;--card:#fff;--low:#e3f2ff;--med:#ffd6a2;--high:#ff9aa2}
+body{margin:0;background:var(--bg);font-family:system-ui, sans-serif;color:#111}
+.site-header{padding:14px 16px;border-bottom:1px solid #e5e5e5;text-align:center;background:#fff}
+.container{max-width:980px;margin:14px auto;padding:0 16px}
+.card{background:var(--card);border:1px solid #e5e5e5;border-radius:12px;padding:14px}
+.note{font-size:14px}
+@media (max-width:700px){#map{height:320px}}
